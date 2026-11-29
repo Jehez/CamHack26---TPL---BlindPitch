@@ -1,0 +1,21 @@
+{
+  "name": "blindpitch-v9-training-kit",
+  "version": "9.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline calibration for the Blind Pitch v9 AI: style identity + strength floor, evaluation-function fit, league and SPRT.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "styles": "node scripts/calibrate_styles.mjs",
+    "meta": "node scripts/meta_game.mjs",
+    "data": "node scripts/gen_eval_data.mjs",
+    "fit": "python3 fit_eval.py",
+    "apply": "node scripts/apply_params.mjs",
+    "pairs": "node scripts/meta_pairs.mjs",
+    "league": "node scripts/league.mjs",
+    "sprt": "node scripts/sprt.mjs",
+    "check": "node scripts/league.mjs --config league_styles.json"
+  }
+}

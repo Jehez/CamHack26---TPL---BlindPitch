@@ -1,0 +1,167 @@
+{
+  "styles": {
+    "long": {
+      "L": 2.1028,
+      "bFwd": 1.2,
+      "lRisk": 0.6,
+      "r": 0.1,
+      "dShot": 6,
+      "w": 0.6,
+      "h": 3,
+      "np": 1,
+      "zp": 8,
+      "pt": 0.6,
+      "f": 0.9,
+      "alpha": 0.5,
+      "g": 0,
+      "beta": 1.5,
+      "lS": 0.5,
+      "pf": -0.2
+    },
+    "press": {
+      "L": 2.5,
+      "bFwd": 0.9,
+      "lRisk": 1,
+      "r": 0.2,
+      "dShot": 4,
+      "w": 0.5,
+      "h": 5,
+      "np": 3,
+      "zp": 11,
+      "pt": 0.9,
+      "f": 0.8,
+      "alpha": 0.4,
+      "g": 1.5,
+      "beta": 1.1865,
+      "lS": 0.7,
+      "pf": 0
+    },
+    "block": {
+      "L": 3,
+      "bFwd": 1,
+      "lRisk": 1.2,
+      "r": 0.1,
+      "dShot": 4,
+      "w": 0.3,
+      "h": 1,
+      "np": 1,
+      "zp": 3,
+      "pt": 0.6,
+      "f": 0.4,
+      "alpha": 0.3,
+      "g": 0,
+      "beta": 2,
+      "lS": 0.5,
+      "pf": 0
+    },
+    "wing": {
+      "L": 2.5,
+      "bFwd": 0.8,
+      "lRisk": 1,
+      "r": 0.3,
+      "dShot": 4.7068,
+      "w": 1,
+      "h": 4,
+      "np": 1,
+      "zp": 8,
+      "pt": 0.55,
+      "f": 0.5,
+      "alpha": 0.5,
+      "g": 0,
+      "beta": 1.5,
+      "lS": 0.5,
+      "pf": 0
+    }
+  },
+  "report": {
+    "long": {
+      "signature": {
+        "passLen": 2.4165,
+        "possession": 0.4184,
+        "wonOppHalf": 0.2848,
+        "defLine": 5.0982,
+        "width": 0.3297,
+        "shotDist": 2.5623,
+        "passRate": 0.6833,
+        "passRun": 0.7093
+      },
+      "targets": {
+        "passLen": 2.4
+      },
+      "winRateVsBalanced": 0.522,
+      "strengthRounds": 1
+    },
+    "press": {
+      "signature": {
+        "passLen": 2.0989,
+        "possession": 0.4571,
+        "wonOppHalf": 0.3158,
+        "defLine": 5.7939,
+        "width": 0.3301,
+        "shotDist": 2.2513,
+        "passRate": 0.6863,
+        "passRun": 0.8908
+      },
+      "targets": {
+        "defLine": 6,
+        "wonOppHalf": 0.35
+      },
+      "winRateVsBalanced": 0.6,
+      "strengthRounds": 1
+    },
+    "block": {
+      "signature": {
+        "passLen": 2.0758,
+        "possession": 0.4403,
+        "wonOppHalf": 0.2508,
+        "defLine": 3.8098,
+        "width": 0.2991,
+        "shotDist": 2.5675,
+        "passRate": 0.5191,
+        "passRun": 0.7695
+      },
+      "targets": {
+        "defLine": 3.2,
+        "wonOppHalf": 0.1
+      },
+      "winRateVsBalanced": 0.5724,
+      "strengthRounds": 1
+    },
+    "wing": {
+      "signature": {
+        "passLen": 2.2624,
+        "possession": 0.4138,
+        "wonOppHalf": 0.2667,
+        "defLine": 5.0676,
+        "width": 0.3783,
+        "shotDist": 2.5788,
+        "passRate": 0.6521,
+        "passRun": 0.844
+      },
+      "targets": {
+        "width": 0.5,
+        "shotDist": 2.6
+      },
+      "winRateVsBalanced": 0.472,
+      "strengthRounds": 1
+    }
+  },
+  "settings": {
+    "params": "params.json",
+    "styles": "long,press,block,wing",
+    "iters": 30,
+    "batch": 200,
+    "a0": 0.4,
+    "n0": 4,
+    "strength": 1070,
+    "rounds": 6,
+    "b0": 6,
+    "planner": "gen",
+    "N": 80,
+    "M": 40,
+    "goal": 2,
+    "steps": 5,
+    "threads": 0,
+    "seed": 1
+  }
+}

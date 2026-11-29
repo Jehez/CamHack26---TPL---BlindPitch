@@ -1,0 +1,65 @@
+{
+  "_comment": "Style check: one Monte Carlo planner agent per fixed style (the AI humans actually face). Read the Behaviour table: styles should still differ in possession, pass length, width, defensive line and where the ball is won. Ratings show that no style is a pushover. ~2-5 min on 15 threads.",
+  "anchor": "planner-balanced",
+  "n": 60,
+  "goal": 2,
+  "steps": 5,
+  "target": 1,
+  "maxStages": 60,
+  "agents": [
+    {
+      "name": "planner-balanced",
+      "planner": "mc",
+      "mc": {
+        "N": 60,
+        "M": 30
+      },
+      "styles": "balanced"
+    },
+    {
+      "name": "planner-tiki",
+      "planner": "mc",
+      "mc": {
+        "N": 60,
+        "M": 30
+      },
+      "styles": "tiki"
+    },
+    {
+      "name": "planner-long",
+      "planner": "mc",
+      "mc": {
+        "N": 60,
+        "M": 30
+      },
+      "styles": "long"
+    },
+    {
+      "name": "planner-press",
+      "planner": "mc",
+      "mc": {
+        "N": 60,
+        "M": 30
+      },
+      "styles": "press"
+    },
+    {
+      "name": "planner-block",
+      "planner": "mc",
+      "mc": {
+        "N": 60,
+        "M": 30
+      },
+      "styles": "block"
+    },
+    {
+      "name": "planner-wing",
+      "planner": "mc",
+      "mc": {
+        "N": 60,
+        "M": 30
+      },
+      "styles": "wing"
+    }
+  ]
+}

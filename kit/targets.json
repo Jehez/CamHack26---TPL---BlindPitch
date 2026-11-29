@@ -1,0 +1,22 @@
+{
+  "_comment": "Signature targets per style, measured with the plain style AI vs a Balanced opponent (v7 Balanced: passLen 2.1, possession 0.44, wonOppHalf 0.25, defLine 5.0, width 0.32, shotDist 2.7, passRate 0.66 completed passes per 10 possession steps, passRun 0.93 consecutive completed passes per possession). Tiki-taka = pass frequency + runs of consecutive passes (levers pf, lRisk). Edit freely. v7.1: press retargeted (defLine 6.0, wonOppHalf 0.35 vs Balanced 5.0 / 0.25).",
+  "tiki": {
+    "passRate": 1.4,
+    "passRun": 1.8
+  },
+  "long": {
+    "passLen": 2.4
+  },
+  "press": {
+    "defLine": 6.0,
+    "wonOppHalf": 0.35
+  },
+  "block": {
+    "defLine": 3.2,
+    "wonOppHalf": 0.1
+  },
+  "wing": {
+    "width": 0.5,
+    "shotDist": 2.6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "League for scripts/league.mjs. Agent fields: name, planner (gen = style generator only, fast; mc = Monte Carlo planner, slow), mc {N, M}, sync (true = both AI teammates share one style), styles (\"random\" | style key | {\"attack\": key, \"defence\": key}), params (path to a params.json checkpoint; default = params.json). Add checkpoints as extra agents to compare them.",
+  "anchor": "style-ai",
+  "n": 400,
+  "goal": 2,
+  "steps": 5,
+  "target": 1,
+  "maxStages": 60,
+  "agents": [
+    { "name": "style-ai", "planner": "gen" },
+    { "name": "style-ai-synced", "planner": "gen", "sync": true },
+    { "name": "balanced-only", "planner": "gen", "styles": "balanced" },
+    { "name": "tiki-only", "planner": "gen", "styles": "tiki" },
+    { "name": "long+block", "planner": "gen", "styles": { "attack": "long", "defence": "block" } },
+    { "name": "planner-fast", "planner": "mc", "mc": { "N": 60, "M": 30 } }
+  ]
+}
